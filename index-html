@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Club des chercheurs d'emploi 50+ | Initiative Formation 86</title>
+<meta name="description" content="Formation Club des chercheurs d'emploi 50+ — Initiative Formation 86, Poitiers. Programme, dates, lieu et inscription.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bleu-fonce: #16324F;
+    --bleu-fonce-2: #0E2338;
+    --orange-accent: #E2672A;
+    --orange-clair: #F0904F;
+    --blanc: #FFFFFF;
+    --gris-clair: #F3F5F6;
+    --gris-sep: #DCE2E5;
+    --texte: #2B2F33;
+    --texte-clair: #55606A;
+    --radius: 14px;
+    --maxw: 1080px;
+  }
+
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    font-family:'Open Sans', Arial, sans-serif;
+    color: var(--texte);
+    background: var(--blanc);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  h1,h2,h3{
+    font-family:'Montserrat', Arial, sans-serif;
+    color: var(--bleu-fonce);
+    line-height: 1.25;
+    margin: 0 0 .6em 0;
+  }
+  a{ color: var(--bleu-fonce); }
+  a:focus-visible, button:focus-visible, summary:focus-visible{
+    outline: 3px solid var(--orange-accent);
+    outline-offset: 2px;
+  }
+  img{ max-width:100%; display:block; }
+  .wrap{ max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  .skip-link{
+    position:absolute; left:-999px; top:0; background:var(--orange-accent); color:#fff;
+    padding:10px 16px; z-index:100; border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{ left:0; }
+
+  /* HEADER */
+  header.site-header{
+    background: linear-gradient(135deg, var(--bleu-fonce) 0%, var(--bleu-fonce-2) 100%);
+    color:#fff;
+    padding: 28px 0 0 0;
+  }
+  .header-top{
+    display:flex; align-items:center; justify-content:space-between; gap:20px;
+    flex-wrap:wrap; padding-bottom: 22px;
+  }
+  .brand{ display:flex; align-items:center; gap:16px; }
+  .brand img{ height:64px; width:auto; background:#fff; border-radius:10px; padding:6px; }
+  .brand-name{ font-family:'Montserrat',sans-serif; font-weight:700; font-size:.95rem; opacity:.9; letter-spacing:.03em; }
+  .infos-pratiques{
+    display:flex; gap:22px; flex-wrap:wrap; font-size:.92rem; font-weight:600;
+  }
+  .infos-pratiques span{ display:flex; align-items:center; gap:8px; }
+
+  .hero{
+    padding: 30px 0 0 0;
+  }
+  .hero-inner{
+    display:grid; grid-template-columns: 1.1fr 0.9fr; gap: 30px; align-items:center;
+    padding-bottom: 40px;
+  }
+  .hero h1{ color:#fff; font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-bottom:.4em; }
+  .hero .accroche{ font-size:1.15rem; color: #DCE8E0; max-width: 46ch; }
+  .cta-row{ margin-top: 22px; display:flex; gap:14px; flex-wrap:wrap; }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Montserrat',sans-serif; font-weight:700; font-size:.95rem;
+    padding: 13px 22px; border-radius: 999px; text-decoration:none;
+    border: 2px solid transparent; cursor:pointer; transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover{ transform: translateY(-2px); }
+  .btn-accent{ background: var(--orange-accent); color:#fff; }
+  .btn-accent:hover{ background: var(--orange-clair); }
+  .btn-outline{ background:transparent; color:#fff; border-color: rgba(255,255,255,.6); }
+  .btn-outline:hover{ border-color:#fff; }
+
+  /* Illustration signature : le chemin de la relance */
+  .illu-path{ width:100%; height:auto; }
+
+  /* SECTIONS */
+  section{ padding: 56px 0; }
+  .section-title{ font-size: 1.6rem; margin-bottom: 6px; }
+  .section-eyebrow{
+    font-family:'Montserrat',sans-serif; font-weight:700; text-transform:uppercase;
+    letter-spacing:.08em; font-size:.78rem; color: var(--orange-accent); margin-bottom:8px; display:block;
+  }
+  .section-lead{ color: var(--texte-clair); max-width: 62ch; margin-bottom: 34px; }
+  .bg-alt{ background: var(--gris-clair); }
+
+  /* PROGRAMME ACCORDION */
+  .accordion{ display:flex; flex-direction:column; gap:12px; }
+  .accordion details{
+    background:#fff; border:1px solid var(--gris-sep); border-radius: var(--radius);
+    overflow:hidden;
+  }
+  .accordion summary{
+    cursor:pointer; list-style:none; padding: 18px 22px;
+    font-family:'Montserrat',sans-serif; font-weight:700; color: var(--bleu-fonce);
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+  }
+  .accordion summary::-webkit-details-marker{ display:none; }
+  .accordion summary .num{
+    color: var(--orange-accent); font-weight:800; margin-right: 12px; font-size:.95rem;
+  }
+  .accordion summary .chevron{
+    flex-shrink:0; width:22px; height:22px; border-radius:50%; background: var(--gris-clair);
+    display:flex; align-items:center; justify-content:center; transition: transform .2s ease;
+  }
+  .accordion details[open] summary .chevron{ transform: rotate(180deg); }
+  .accordion .panel{ padding: 0 22px 20px 22px; color: var(--texte-clair); }
+  .accordion .panel p{ margin:.3em 0; }
+  .placeholder-note{
+    background: #FFF7E6; border:1px solid #F0D28A; color:#7A5B00; border-radius:10px;
+    padding: 14px 18px; font-size:.9rem; margin-bottom: 26px;
+  }
+
+  /* IMPULS 50+ */
+  .impuls-grid{
+    display:grid; grid-template-columns: 1fr 1.3fr; gap: 34px; align-items:start; margin-bottom: 22px;
+  }
+  .impuls-objectifs{ margin:0; padding-left: 1.2em; color: var(--texte); }
+  .impuls-objectifs li{ margin-bottom: 10px; font-weight:600; }
+  .timeline{
+    display:flex; gap: 14px; flex-wrap:wrap;
+  }
+  .timeline-step{
+    flex: 1 1 150px; background:#fff; border:1px solid var(--gris-sep); border-radius: 12px;
+    padding: 16px; display:flex; flex-direction:column; gap:6px; text-align:center;
+    border-top: 4px solid var(--orange-accent);
+  }
+  .timeline-date{ font-family:'Montserrat',sans-serif; font-weight:700; color: var(--orange-accent); font-size:.85rem; }
+  .timeline-label{ font-weight:700; color: var(--bleu-fonce); font-size:.92rem; }
+  .timeline-duree{ font-size:.82rem; color: var(--texte-clair); }
+  .timeline-total{ text-align:center; font-weight:700; color: var(--bleu-fonce); margin-top: 18px; }
+  .impuls-contact{
+    text-align:center; font-weight:700; color: var(--bleu-fonce);
+    background:#fff; border:1px solid var(--gris-sep); border-radius: 12px; padding: 16px; margin-top: 10px;
+  }
+  @media (max-width: 720px){
+    .impuls-grid{ grid-template-columns: 1fr; }
+  }
+
+  /* CARTE */
+  .map-frame{
+    border-radius: var(--radius); overflow:hidden; border:1px solid var(--gris-sep);
+    box-shadow: 0 6px 20px rgba(22,50,79,.08);
+  }
+  .map-frame iframe{ width:100%; height: 380px; border:0; display:block; }
+  .adresse-box{
+    margin-top: 18px; display:flex; align-items:flex-start; gap: 12px;
+    font-weight:600; color: var(--bleu-fonce);
+  }
+
+  /* TELECHARGEMENTS */
+  .downloads{ display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 18px; }
+  .dl-card{
+    background:#fff; border:1px solid var(--gris-sep); border-radius: var(--radius);
+    padding: 22px; text-align:left; text-decoration:none; color: var(--texte);
+    display:flex; flex-direction:column; gap:10px; transition: box-shadow .15s ease, transform .15s ease;
+  }
+  .dl-card:hover{ box-shadow: 0 8px 22px rgba(22,50,79,.12); transform: translateY(-3px); }
+  .dl-card .dl-icon{
+    width:44px; height:44px; border-radius:10px; background: var(--gris-clair);
+    display:flex; align-items:center; justify-content:center; color: var(--orange-accent);
+  }
+  .dl-card .dl-title{ font-family:'Montserrat',sans-serif; font-weight:700; color: var(--bleu-fonce); }
+  .dl-card .dl-sub{ font-size:.88rem; color: var(--texte-clair); }
+
+  /* FOOTER */
+  footer{
+    background: var(--bleu-fonce-2); color: #E7ECEF; padding: 44px 0 30px 0; margin-top: 20px;
+  }
+  .footer-grid{
+    display:grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 26px;
+  }
+  footer h2{ color:#fff; font-size:1.05rem; }
+  footer a{ color: var(--orange-clair); }
+  .footer-bottom{
+    border-top: 1px solid rgba(255,255,255,.15); padding-top: 18px; font-size:.85rem; color:#AEB9C0;
+    display:flex; flex-wrap:wrap; gap:10px 20px; justify-content:space-between;
+  }
+
+  @media (max-width: 820px){
+    .hero-inner{ grid-template-columns: 1fr; }
+    .footer-grid{ grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .btn, .dl-card, .accordion summary .chevron{ transition:none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+      <div class="brand">
+        <img src="logo.png" alt="Logo Initiative Formation 86">
+        <span class="brand-name">Initiative Formation 86</span>
+      </div>
+      <div class="infos-pratiques">
+        <span>📅 Information collective le 10 mars 2026</span>
+        <span>📍 Antenne Poitiers (86000)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>Club des chercheurs d'emploi 50+</h1>
+        <p class="accroche">Rejoignez-nous pour redynamiser votre recherche d'emploi ! Un accompagnement collectif et concret pour valoriser vos compétences, comprendre les codes du marché du travail et engager une prospection active vers l'emploi.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="#programme">Voir le programme</a>
+          <a class="btn btn-outline" href="#lieu">Voir le lieu</a>
+        </div>
+      </div>
+      <div>
+        <!-- Illustration signature : le chemin de la relance -->
+        <svg class="illu-path" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration d'un chemin symbolisant les étapes de la relance professionnelle">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1E425F"/>
+              <stop offset="100%" stop-color="#16324F"/>
+            </linearGradient>
+          </defs>
+          <rect width="480" height="320" rx="18" fill="url(#skyGrad)"/>
+          <path d="M40 250 Q 140 260 180 200 T 300 150 T 440 90" fill="none" stroke="#F0904F" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <circle cx="40" cy="250" r="9" fill="#E2672A"/>
+          <circle cx="185" cy="198" r="9" fill="#E2672A"/>
+          <circle cx="300" cy="150" r="9" fill="#E2672A"/>
+          <circle cx="440" cy="90" r="11" fill="#F0904F"/>
+          <g fill="#EAF2ED" font-family="Open Sans, sans-serif" font-size="13" font-weight="600">
+            <text x="20" y="278">Bilan</text>
+            <text x="150" y="226">Outils</text>
+            <text x="265" y="176">Réseau</text>
+            <text x="408" y="70">Emploi</text>
+          </g>
+          <circle cx="440" cy="90" r="20" fill="none" stroke="#F0904F" stroke-width="2" opacity=".6"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- PROGRAMME -->
+  <section id="programme">
+    <div class="wrap">
+      <span class="section-eyebrow">Le parcours</span>
+      <h2 class="section-title">Programme de la formation</h2>
+      <p class="section-lead">5 semaines d'accompagnement, pensées pour avancer étape par étape et en groupe. Cliquez sur une étape pour en découvrir le contenu.</p>
+
+      <div class="accordion">
+        <details open>
+          <summary><span><span class="num">01</span>Présentation du Club</span><span class="chevron">▾</span></summary>
+          <div class="panel">
+            <p>Le Club des Chercheurs d'Emploi 50+ est une action collective pensée pour les personnes de plus de 50 ans, dans une logique de co-construction et de projection vers l'emploi. En valorisant les expériences professionnelles, les compétences transférables et les envies de chacun, le club accompagne ses membres à travers une dynamique de groupe bienveillante, des outils concrets, et des recherches d'immersions en entreprise ciblées.</p>
+            <p><strong>Public :</strong> groupe de 15 demandeurs d'emploi de plus de 50 ans, inscrits à France Travail.</p>
+            <p><strong>Durée :</strong> 5 semaines d'accompagnement</p>
+            <p><strong>Prérequis :</strong> volonté de repositionnement professionnel, participation aux ateliers collectifs et à deux immersions en entreprise, mobilité sur le bassin d'emploi concerné.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="num">02</span>Objectifs pédagogiques</span><span class="chevron">▾</span></summary>
+          <div class="panel">
+            <p>Impulser une dynamique de remobilisation en travaillant la confiance, la motivation et la posture professionnelle.</p>
+            <p>Identifier, valoriser et activer les compétences techniques, transversales et personnelles acquises tout au long du parcours.</p>
+            <p>Comprendre le monde du travail actuel, les attentes des recruteurs et les codes implicites du marché.</p>
+            <p>Renforcer la capacité à se présenter avec impact : pitch, entretiens, réseau, posture et outils adaptés.</p>
+            <p>Construire ou ajuster un projet professionnel réaliste, motivant et cohérent avec les opportunités du marché local.</p>
+            <p>Développer une prospection active vers les entreprises ciblées, jusqu'à l'immersion ou l'emploi.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="num">03</span>Semaine 1 — Lancement</span><span class="chevron">▾</span></summary>
+          <div class="panel">
+            <p><strong>Information collective</strong> (2h) — le 10 mars 2026 à Chasseneuil-du-Poitou, Agence France Travail.</p>
+            <p><strong>Entretiens individuels</strong> (30 min/participant) — les 10 et 11 mars, pour identifier la motivation, vérifier la disponibilité et recueillir les premiers éléments de parcours et de ciblage.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="num">04</span>Semaines 2 à 5 — Se positionner et viser juste</span><span class="chevron">▾</span></summary>
+          <div class="panel">
+            <p>Du 19 mars au 9 avril 2026, à raison de deux jours par semaine :</p>
+            <p><strong>Semaine 2</strong> — Démarrer le club (présentation, cohésion, clarification de l'objectif) puis explorer son parcours et faire émerger ses cibles.</p>
+            <p><strong>Semaine 3</strong> — Préparer l'entrée en immersion (postures, objectifs, projection avec l'intervention d'une conseillère en image), puis définir son projet à court terme.</p>
+            <p><strong>Semaine 4</strong> — Structurer sa démarche (ciblage et outils de contact) avec une journée d'appui de la formatrice pour la prospection entreprise.</p>
+            <p><strong>Semaine 5</strong> — Démarcher les entreprises (mail, téléphone, relance) avec une nouvelle journée d'appui de la formatrice.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="num">05</span>Bilan et suite du parcours</span><span class="chevron">▾</span></summary>
+          <div class="panel">
+            <p><strong>Entretiens individuels de bilan</strong> (1h/participant) — les 14 et 15 avril 2026 : retour personnalisé sur le parcours réalisé.</p>
+            <p>Deux suites possibles : poursuivre en autonomie le parcours initié, ou entrer dans la prestation complémentaire <strong>Impuls'50+</strong> (immersion(s), consolidation du projet) pour aller plus loin.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="num">06</span>Moyens et méthodes pédagogiques</span><span class="chevron">▾</span></summary>
+          <div class="panel">
+            <p>Pédagogie active et expérientielle : mises en situation, jeux de rôle, ateliers participatifs, exercices de projection.</p>
+            <p>Coaching individuel et collectif : questionnement socratique, visualisation mentale, recadrage, ancrage positif.</p>
+            <p>Apprentissage par les pairs : échanges et feedbacks croisés.</p>
+            <p>Méthode projet : préparation d'un événement grand public, création de supports personnels, implication concrète dans la prospection.</p>
+            <p>L'organisme s'engage à accompagner chaque membre dans la recherche d'au moins une immersion professionnelle.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPULS 50+ -->
+  <section id="impuls" class="bg-alt">
+    <div class="wrap">
+      <span class="section-eyebrow">Et après le Club ?</span>
+      <h2 class="section-title">Impuls'50+ — Tester votre projet professionnel sur le terrain</h2>
+      <p class="section-lead">Une action complémentaire pour aller plus loin après le Club des chercheurs d'emploi 50+, et confronter son projet à la réalité du terrain.</p>
+
+      <div class="impuls-grid">
+        <ul class="impuls-objectifs">
+          <li>Tester votre projet professionnel en conditions réelles</li>
+          <li>Analyser votre expérience pour ajuster votre orientation</li>
+          <li>Renforcer votre capacité à vous valoriser</li>
+          <li>Construire un plan d'action concret</li>
+          <li>Faire reconnaître vos compétences par les acteurs du monde économique</li>
+        </ul>
+
+        <div class="timeline">
+          <div class="timeline-step">
+            <span class="timeline-date">23 avril 2026</span>
+            <span class="timeline-label">Lancer la dynamique</span>
+            <span class="timeline-duree">1 semaine</span>
+          </div>
+          <div class="timeline-step">
+            <span class="timeline-date">27 avril – 15 mai</span>
+            <span class="timeline-label">Immersion(s)</span>
+            <span class="timeline-duree">3 semaines</span>
+          </div>
+          <div class="timeline-step">
+            <span class="timeline-date">20 – 29 mai</span>
+            <span class="timeline-label">Valoriser, rebondir, se projeter</span>
+            <span class="timeline-duree">2 semaines</span>
+          </div>
+          <div class="timeline-step">
+            <span class="timeline-date">2 – 3 juin</span>
+            <span class="timeline-label">Bilan — entretiens individuels</span>
+            <span class="timeline-duree">1h/participant</span>
+          </div>
+        </div>
+        <p class="timeline-total">Durée totale : 7 semaines</p>
+      </div>
+
+      <p class="impuls-contact">📞 Vous êtes intéressé(e) ? Contactez votre conseiller(ère) France Travail – Chasseneuil-du-Poitou.</p>
+    </div>
+  </section>
+
+  <!-- CARTE -->
+  <section id="lieu">
+    <div class="wrap">
+      <span class="section-eyebrow">Nous rejoindre</span>
+      <h2 class="section-title">Dates et lieu de la formation</h2>
+      <p class="section-lead">La formation se déroule à Poitiers, dans un lieu facile d'accès.</p>
+
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps?q=R%C3%A9sidence+les+H%C3%A9liotropes,+6+all%C3%A9e+du+Nivernais,+86000+Poitiers&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Carte de localisation de la formation - Résidence les Héliotropes, Poitiers">
+        </iframe>
+      </div>
+      <p class="adresse-box">📍 Résidence les Héliotropes — 6 allée du Nivernais, 86000 Poitiers</p>
+    </div>
+  </section>
+
+  <!-- TELECHARGEMENTS -->
+  <section id="documents">
+    <div class="wrap">
+      <span class="section-eyebrow">Ressources</span>
+      <h2 class="section-title">Documents à télécharger</h2>
+      <p class="section-lead">Retrouvez toutes les informations utiles en un clic.</p>
+
+      <div class="downloads">
+        <a class="dl-card" href="programme.pdf" download>
+          <span class="dl-icon" aria-hidden="true">📄</span>
+          <span class="dl-title">Programme complet</span>
+          <span class="dl-sub">programme.pdf</span>
+        </a>
+        <a class="dl-card" href="flyer.pdf" download>
+          <span class="dl-icon" aria-hidden="true">📰</span>
+          <span class="dl-title">Flyer de présentation</span>
+          <span class="dl-sub">flyer.pdf</span>
+        </a>
+        <a class="dl-card" href="logo.png" download>
+          <span class="dl-icon" aria-hidden="true">🖼️</span>
+          <span class="dl-title">Logo de l'organisme</span>
+          <span class="dl-sub">logo.png</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Contact formateur</h2>
+        <p>Nathalie IMBERT<br>
+        📞 <a href="tel:0662309853">06 62 30 98 53</a><br>
+        ✉️ <a href="mailto:nimbert@initiative-formation86.fr">nimbert@initiative-formation86.fr</a></p>
+      </div>
+      <div>
+        <h2>Inclusion & handicap</h2>
+        <p>Notre référente handicap est à votre écoute pour adapter la formation à vos besoins : contactez-la directement par email.<br>
+        Delphine DUCHESNES — <a href="mailto:dduchesnes@initiative-formation86.fr">dduchesnes@initiative-formation86.fr</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Initiative Formation 86 — Espace Rouault, 2 rue Georges Rouault, 86100 Châtellerault — Tél : 05 49 21 94 53</span>
+      <span>Formation ouverte à tous, engagement RSE et accessibilité au cœur de notre démarche</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
